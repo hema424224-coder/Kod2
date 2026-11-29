@@ -7,4 +7,4 @@ model = LinearRegression()
 model.fit(z, y)
 
 tahmin = model.predict([[50]])
-print(tahmin)
+print(tahmin) 
